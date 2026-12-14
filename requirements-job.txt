@@ -1,0 +1,6 @@
+yfinance
+ta
+xgboost
+transformers
+pandas
+feedparser
